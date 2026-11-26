@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171310">
+<title>RANGAWA — Ethnic Streetwear, Reimagined</title>
+<meta name="description" content="Rangawa: hand-block printed, heavyweight ethnic streetwear. Oversized kurtas, bandhani hoodies, kantha bombers. Limited drops.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;0,9..144,900;1,9..144,500;1,9..144,800&family=DM+Sans:wght@400;500;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Preloader -->
+<div class="preloader" id="pre" aria-hidden="true">
+  <div class="pre-word"><span>R</span><span>A</span><span>N</span><span>G</span><span>A</span><span>W</span><span>A</span></div>
+  <div class="pre-deva">रंगावा</div>
+  <div class="pre-bar"><i id="preBar"></i></div>
+  <div class="pre-count" id="preCount">0</div>
+</div>
+
+<div class="cursor" id="cursor"><span id="cursorLabel"></span></div>
+<div class="progress" id="progress"></div>
+
+<div class="announce">
+  <div class="announce-track">
+    <span>FREE SHIPPING OVER ₹3,499</span><i>✦</i><span>DROP 03 · MONSOON MAHARANI — LIVE SOON</span><i>✦</i><span>CODE RANGA10 FOR 10% OFF</span><i>✦</i>
+    <span>FREE SHIPPING OVER ₹3,499</span><i>✦</i><span>DROP 03 · MONSOON MAHARANI — LIVE SOON</span><i>✦</i><span>CODE RANGA10 FOR 10% OFF</span><i>✦</i>
+  </div>
+</div>
+
+<header class="header" id="header">
+  <button class="burger" id="burger" aria-label="Menu"><span></span><span></span></button>
+  <nav class="nav" id="nav">
+    <a href="#/shop" data-route="shop">Shop all</a>
+    <a href="#/shop?cat=men" data-route="men">Men</a>
+    <a href="#/shop?cat=women" data-route="women">Women</a>
+    <a href="#/story" data-route="story">Our story</a>
+    <a href="#/contact" data-route="contact">Contact</a>
+  </nav>
+  <a href="#/" class="logo" aria-label="Rangawa home">RANGAWA<small>रंगावा</small></a>
+  <div class="header-actions">
+    <button class="icon-link" id="searchBtn" aria-label="Search">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+    </button>
+    <a href="#/account" class="icon-link" aria-label="Account">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+    </a>
+    <a href="#/wishlist" class="icon-link" aria-label="Wishlist">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 20s-7-4.6-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.4-7 10-7 10z"/></svg>
+      <span class="count" id="wishCount">0</span>
+    </a>
+    <button class="icon-link" id="cartBtn" aria-label="Open bag">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg>
+      <span class="count" id="cartCount">0</span>
+    </button>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <h4>Join the Rangawa circle</h4>
+      <p>First access to drops, behind-the-loom stories, and a little festive discount.</p>
+      <form id="newsForm" class="inline-form"><input type="email" placeholder="Your email" required aria-label="Email"><button class="btn light" type="submit">Join</button></form>
+    </div>
+    <div class="footer-col"><h5>Shop</h5><a href="#/shop?cat=men">Men</a><a href="#/shop?cat=women">Women</a><a href="#/shop?cat=unisex">Unisex</a><a href="#/shop?cat=new">New drop</a></div>
+    <div class="footer-col"><h5>Rangawa</h5><a href="#/story">Our story</a><a href="#/contact">Contact</a><a href="#/policies">Shipping &amp; returns</a><a href="#/policies">Privacy &amp; terms</a><a href="#/wishlist">Wishlist</a></div>
+    <div class="footer-col"><h5>Follow</h5><a href="#" onclick="return false">Instagram</a><a href="#" onclick="return false">Pinterest</a><a href="#" onclick="return false">YouTube</a></div>
+  </div>
+  <div class="footer-word" aria-hidden="true">RANGAWA</div>
+  <div class="footer-bottom"><span>© 2026 Rangawa. All rights reserved.</span><span>Made with rang &amp; roots.</span></div>
+</footer>
+
+<!-- Search -->
+<div class="search" id="search" aria-hidden="true">
+  <button class="close-x" id="closeSearch" aria-label="Close search">✕</button>
+  <div class="search-inner">
+    <input id="searchInput" type="search" placeholder="Search kurta, hoodie, bandhani…" autocomplete="off">
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+
+<!-- Cart drawer -->
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="Shopping bag">
+  <div class="drawer-head"><h3>Your bag</h3><button class="close-x" id="closeCart" aria-label="Close bag">✕</button></div>
+  <div class="ship-meter" id="shipMeter"></div>
+  <div class="drawer-body" id="drawerBody"></div>
+  <div class="drawer-foot" id="drawerFoot"></div>
+</aside>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
